@@ -1,0 +1,29 @@
+{
+  "name": "electron-desktop-widget",
+  "version": "1.0.0",
+  "description": "A desktop background widget with calendar and todo functionality",
+  "buildDate": "2025-09-16T15:44:01.935Z",
+  "buildNumber": "1758037441936",
+  "gitCommit": "unknown",
+  "nodeVersion": "v24.8.0",
+  "electronVersion": "^27.0.0",
+  "optimizations": {
+    "jsMinified": true,
+    "cssMinified": true,
+    "assetsOptimized": true,
+    "performanceEnhanced": true
+  },
+  "files": {
+    "main": "main.js",
+    "renderer": "renderer/index.html",
+    "preload": "renderer/preload.js"
+  },
+  "features": [
+    "desktop-background",
+    "system-tray",
+    "calendar",
+    "todo-management",
+    "data-persistence",
+    "performance-optimized"
+  ]
+}

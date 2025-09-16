@@ -1,0 +1,12 @@
+[
+  {
+    "name": "icon.svg",
+    "size": 1677,
+    "path": "assets/icon.svg"
+  },
+  {
+    "name": "manifest.json",
+    "size": 173,
+    "path": "assets/manifest.json"
+  }
+]

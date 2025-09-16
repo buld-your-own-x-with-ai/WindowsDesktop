@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desktop Widget</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <div id="app">
+        <div class="widget-container">
+            <div class="panel left-panel">
+                <div class="panel-header">
+                    <h2 class="panel-title">日历</h2>
+                </div>
+                <div class="panel-content">
+                    <div id="calendar-container" class="component-container">
+                        <!-- Calendar component will be rendered here -->
+                        <div class="placeholder">
+                            <div class="placeholder-icon">📅</div>
+                            <div class="placeholder-text">日历组件将在后续任务中实现</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="panel-divider"></div>
+            
+            <div class="panel right-panel">
+                <div class="panel-header">
+                    <h2 class="panel-title">待办事项</h2>
+                </div>
+                <div class="panel-content">
+                    <div id="todo-container" class="component-container">
+                        <!-- Todo component will be rendered here -->
+                        <div class="placeholder">
+                            <div class="placeholder-icon">✓</div>
+                            <div class="placeholder-text">待办事项组件将在后续任务中实现</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="preload.js"></script>
+    <script src="js/performance.js"></script>
+    <script src="js/PerformanceUtils.js"></script>
+    <script src="js/ErrorHandler.js"></script>
+    <script src="js/CalendarComponent.js"></script>
+    <script src="js/TodoModel.js"></script>
+    <script src="js/TodoComponent.js"></script>
+    <script src="js/DataService.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

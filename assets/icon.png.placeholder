@@ -1,0 +1,12 @@
+# Icon Placeholder
+
+This is a placeholder for the icon file.
+
+To generate proper icons:
+1. Create a high-resolution PNG (1024x1024) of your app icon
+2. Use tools like:
+   - electron-icon-builder
+   - icon-gen
+   - Online converters
+
+For now, the SVG icon will be used as a fallback.
